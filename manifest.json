@@ -1,0 +1,10 @@
+{
+	"id": "zerava-vault-guard",
+	"name": "Zerava Vault Guard",
+	"version": "0.1.0",
+	"minAppVersion": "1.5.0",
+	"description": "Checks notes for hidden instructions through the local Perun guard and marks suspicious notes.",
+	"author": "Zerava Technologies Inc.",
+	"authorUrl": "https://zeravatech.ca",
+	"isDesktopOnly": true
+}
